@@ -54,6 +54,7 @@ pub static DEV_REPOS: &[&str] = &[
     "system76-wallpapers",
     "systemd",
     "ubuntu-drivers-common",
+    "venus-protocol",
     "virtualbox",
     "virtualbox-ext-pack",
     "wayland",
