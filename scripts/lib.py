@@ -59,10 +59,11 @@ DEV_REPOS = (
     "system76-wallpapers",
     "systemd",
     "ubuntu-drivers-common",
+    "venus-protocol",
     "virtualbox",
     "virtualbox-ext-pack",
     "wayland",
-    "wayland-protocols"
+    "wayland-protocols",
     "zfs-linux",
 )
 
